@@ -1,0 +1,62 @@
+{
+  "id": "christmas-rose-dark",
+  "label": "圣诞玫红",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1F2734",
+    "foreground": "#EEF1F9",
+    "primary": "#E892C8",
+    "primaryForeground": "#161C26",
+    "codeForeground": "#F4C5E6",
+    "sidebar": "#161C26",
+    "card": "#293342",
+    "homeGlow": "#E892C82E",
+    "border": "#CCCFF224",
+    "cardBorder": "#EFCCEA36",
+    "link": "#93B4EB",
+    "success": "#82C8B5",
+    "warning": "#F5D89A",
+    "error": "#F4767B",
+    "sidebarStrong": "#10151D",
+    "cardStrong": "#313D4F",
+    "borderStrong": "#CCCFF24D",
+    "cardBorderStrong": "#E892C866"
+  },
+  "syntax": {
+    "comment": "#8E9FB9",
+    "punctuation": "#B4C2DC",
+    "property": "#B6CCF4",
+    "deleted": "#F58084",
+    "inserted": "#88CEBC",
+    "tag": "#EE9ED0",
+    "constant": "#F6DEA6",
+    "number": "#F6DEA6",
+    "string": "#92D4C2",
+    "attrName": "#F5C4E4",
+    "builtin": "#9BC0F2",
+    "operator": "#E892C8",
+    "variable": "#ECEFF8",
+    "attrValue": "#92D4C2",
+    "keyword": "#F09BD0",
+    "function": "#9ABCEF",
+    "className": "#F7DFAA",
+    "regex": "#F4B8DC"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-wallpaper.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-wallpaper.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
